@@ -168,11 +168,11 @@ The following captures show the existing v1.0 application with synthetic data. T
 
 | SOC overview | Email exposure |
 | :---: | :---: |
-| <img src="01-dashboard.png" alt="SOC dashboard" width="100%" /> | <img src="images/02-email-exposure.png" alt="Email exposure checker" width="100%" /> |
+| <img src="01-dashboard.png" alt="SOC dashboard" width="100%" /> | <img src="02-email-exposure.png" alt="Email exposure checker" width="100%" /> |
 | **Phishing assessment** | **Defensive simulation** |
-| <img src="03-phishing-analysis.png" alt="Phishing assessment" width="100%" /> | <img src="images/04-attack-simulation.png" alt="Defensive event simulation" width="100%" /> |
+| <img src="03-phishing-analysis.png" alt="Phishing assessment" width="100%" /> | <img src="04-attack-simulation.png" alt="Defensive event simulation" width="100%" /> |
 | **Incident response** | **Security reports** |
-| <img src="05-incident-response.png" alt="Incident response" width="100%" /> | <img src="images/06-security-reports.png" alt="Security reporting" width="100%" /> |
+| <img src="05-incident-response.png" alt="Incident response" width="100%" /> | <img src="06-security-reports.png" alt="Security reporting" width="100%" /> |
 
 ## Repository structure
 
