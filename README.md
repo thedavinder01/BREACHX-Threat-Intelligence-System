@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/breachx-banner.png" alt="BREACHX — Cyber Threat Intelligence System" width="100%" />
+<img src="breachx-banner.png" alt="BREACHX — Cyber Threat Intelligence System" width="100%" />
 
 # BREACHX
 
@@ -45,7 +45,7 @@ The project was motivated by the security implications of customer data breaches
 
 ## Threat analysis workflow
 
-<img src="assets/threat-analysis-workflow.png" alt="Conceptual BREACHX workflow from demo data through analysis, risk classification, incident response and reporting" width="100%" />
+<img src="threat-analysis-workflow.png" alt="Conceptual BREACHX workflow from demo data through analysis, risk classification, incident response and reporting" width="100%" />
 
 1. **Ingest:** Load synthetic exposure records or provide sample message text.
 2. **Analyze:** Evaluate local matches and configured phishing indicators.
@@ -168,11 +168,11 @@ The following captures show the existing v1.0 application with synthetic data. T
 
 | SOC overview | Email exposure |
 | :---: | :---: |
-| <img src="images/01-dashboard.png" alt="SOC dashboard" width="100%" /> | <img src="images/02-email-exposure.png" alt="Email exposure checker" width="100%" /> |
+| <img src="01-dashboard.png" alt="SOC dashboard" width="100%" /> | <img src="images/02-email-exposure.png" alt="Email exposure checker" width="100%" /> |
 | **Phishing assessment** | **Defensive simulation** |
-| <img src="images/03-phishing-analysis.png" alt="Phishing assessment" width="100%" /> | <img src="images/04-attack-simulation.png" alt="Defensive event simulation" width="100%" /> |
+| <img src="03-phishing-analysis.png" alt="Phishing assessment" width="100%" /> | <img src="images/04-attack-simulation.png" alt="Defensive event simulation" width="100%" /> |
 | **Incident response** | **Security reports** |
-| <img src="images/05-incident-response.png" alt="Incident response" width="100%" /> | <img src="images/06-security-reports.png" alt="Security reporting" width="100%" /> |
+| <img src="05-incident-response.png" alt="Incident response" width="100%" /> | <img src="images/06-security-reports.png" alt="Security reporting" width="100%" /> |
 
 ## Repository structure
 
@@ -215,7 +215,7 @@ BREACHX-Threat-Intelligence-System/
 
 ## Project showcase
 
-<img src="assets/breachx-project-poster.png" alt="BREACHX project branding and defensive workflow poster" width="100%" />
+<img src="breachx-project-poster.png" alt="BREACHX project branding and defensive workflow poster" width="100%" />
 
 ## Author
 
